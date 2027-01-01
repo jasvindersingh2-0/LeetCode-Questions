@@ -7,7 +7,6 @@ public class Solution extends VersionControl {
         int high = n;
         int ans = -1;
         int mid = -1;
-        System.out.println(0/2);
         while(low<=high){
             mid = low + ((high-low)/2);
             if(isBadVersion(mid)){
